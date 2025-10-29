@@ -1,0 +1,14 @@
+[project]
+name = "a3-nomina-cleaner"
+version = "0.1.0"
+description = "Saca las basura de la aplicación A3 Nomina para poder instalar las actualizaciones."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires      = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+a3-nomina-cleaner = "cleaner.__main__:main"
